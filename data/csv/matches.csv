@@ -1,0 +1,4 @@
+id,competition_id,season_id,match_date,home_team_id,away_team_id,home_score,away_score,stadium
+3773386,11,90,2020-10-31,206,217,1,1,Estadio de Mendizorroza
+3773565,11,90,2021-01-09,1049,217,0,4,Estadio Nuevo Los Cármenes
+3773457,11,90,2021-05-16,217,209,1,2,Spotify Camp Nou
